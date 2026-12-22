@@ -1,0 +1,148 @@
+{
+  "dataset": "2026 US Banks QuickBooks INTU.BID & OFX 1.02 Reference Table",
+  "version": "2026.1",
+  "license": "MIT",
+  "maintained_by": "ClearQBO",
+  "tools": {
+    "pdf_to_qbo": "https://clearqbo.com/pdf-to-qbo",
+    "csv_to_qbo": "https://clearqbo.com/csv-to-qbo",
+    "credit_card_to_qbo": "https://clearqbo.com/credit-card-statement-to-qbo",
+    "qif_to_qbo": "https://clearqbo.com/qif-to-qbo",
+    "mt940_to_csv": "https://clearqbo.com/mt940-to-csv"
+  },
+  "count": 11,
+  "banks": [
+    {
+      "id": "wellsfargo",
+      "institution": "Wells Fargo",
+      "label": "Wells Fargo (Default Universal BID 3000)",
+      "intu_bid": "3000",
+      "fid": "3000",
+      "org": "WF",
+      "default_account_type": "CHECKING",
+      "uses_universal_fallback_bid": false,
+      "positive_charges_hint": false,
+      "notes": ""
+    },
+    {
+      "id": "chase",
+      "institution": "Chase",
+      "label": "JPMorgan Chase",
+      "intu_bid": "10898",
+      "fid": "10898",
+      "org": "B1",
+      "default_account_type": "CHECKING",
+      "uses_universal_fallback_bid": false,
+      "positive_charges_hint": false,
+      "notes": ""
+    },
+    {
+      "id": "bofa",
+      "institution": "Bank of America",
+      "label": "Bank of America",
+      "intu_bid": "5959",
+      "fid": "5959",
+      "org": "BOFA",
+      "default_account_type": "CHECKING",
+      "uses_universal_fallback_bid": false,
+      "positive_charges_hint": false,
+      "notes": ""
+    },
+    {
+      "id": "citi",
+      "institution": "Citibank",
+      "label": "Citibank",
+      "intu_bid": "24909",
+      "fid": "24909",
+      "org": "Citigroup",
+      "default_account_type": "CHECKING",
+      "uses_universal_fallback_bid": false,
+      "positive_charges_hint": false,
+      "notes": ""
+    },
+    {
+      "id": "amex",
+      "institution": "American Express",
+      "label": "American Express",
+      "intu_bid": "3101",
+      "fid": "3101",
+      "org": "AMEX",
+      "default_account_type": "CREDITCARD",
+      "uses_universal_fallback_bid": false,
+      "positive_charges_hint": true,
+      "notes": "Amex statements often list purchases as positive numbers. Use \"Flip Signs\" if charges import as payments."
+    },
+    {
+      "id": "capitalone",
+      "institution": "Capital One",
+      "label": "Capital One",
+      "intu_bid": "10098",
+      "fid": "10098",
+      "org": "Capital One",
+      "default_account_type": "CREDITCARD",
+      "uses_universal_fallback_bid": false,
+      "positive_charges_hint": true,
+      "notes": ""
+    },
+    {
+      "id": "usbank",
+      "institution": "U.S. Bank",
+      "label": "U.S. Bank",
+      "intu_bid": "3000",
+      "fid": "3000",
+      "org": "US Bank",
+      "default_account_type": "CHECKING",
+      "uses_universal_fallback_bid": true,
+      "positive_charges_hint": false,
+      "notes": "Uses universal QuickBooks fallback BID 3000 for maximum WebConnect compatibility. You can override with your regional BID if needed."
+    },
+    {
+      "id": "pnc",
+      "institution": "PNC",
+      "label": "PNC Bank",
+      "intu_bid": "3000",
+      "fid": "3000",
+      "org": "PNC Bank",
+      "default_account_type": "CHECKING",
+      "uses_universal_fallback_bid": true,
+      "positive_charges_hint": false,
+      "notes": "Uses universal QuickBooks fallback BID 3000. Override with a custom BID if required by your fidir.txt."
+    },
+    {
+      "id": "mercury",
+      "institution": "Mercury",
+      "label": "Mercury",
+      "intu_bid": "3000",
+      "fid": "3000",
+      "org": "Mercury",
+      "default_account_type": "CHECKING",
+      "uses_universal_fallback_bid": true,
+      "positive_charges_hint": false,
+      "notes": "Mercury exports map cleanly to QuickBooks using universal fallback BID 3000."
+    },
+    {
+      "id": "relay",
+      "institution": "Relay",
+      "label": "Relay Financial",
+      "intu_bid": "3000",
+      "fid": "3000",
+      "org": "Relay",
+      "default_account_type": "CHECKING",
+      "uses_universal_fallback_bid": true,
+      "positive_charges_hint": false,
+      "notes": "Relay statements map cleanly to QuickBooks using universal fallback BID 3000."
+    },
+    {
+      "id": "generic",
+      "institution": "Generic Bank",
+      "label": "Generic Bank / Credit Union PDF",
+      "intu_bid": "3000",
+      "fid": "3000",
+      "org": "BANK",
+      "default_account_type": "CHECKING",
+      "uses_universal_fallback_bid": true,
+      "positive_charges_hint": false,
+      "notes": ""
+    }
+  ]
+}

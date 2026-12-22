@@ -1,0 +1,12 @@
+id,institution,intu_bid,fid,org,default_account_type,uses_universal_fallback_bid,positive_charges_hint,notes
+wellsfargo,Wells Fargo,3000,3000,WF,CHECKING,false,false,
+chase,Chase,10898,10898,B1,CHECKING,false,false,
+bofa,Bank of America,5959,5959,BOFA,CHECKING,false,false,
+citi,Citibank,24909,24909,Citigroup,CHECKING,false,false,
+amex,American Express,3101,3101,AMEX,CREDITCARD,false,true,"Amex statements often list purchases as positive numbers. Use ""Flip Signs"" if charges import as payments."
+capitalone,Capital One,10098,10098,Capital One,CREDITCARD,false,true,
+usbank,U.S. Bank,3000,3000,US Bank,CHECKING,true,false,Uses universal QuickBooks fallback BID 3000 for maximum WebConnect compatibility. You can override with your regional BID if needed.
+pnc,PNC,3000,3000,PNC Bank,CHECKING,true,false,Uses universal QuickBooks fallback BID 3000. Override with a custom BID if required by your fidir.txt.
+mercury,Mercury,3000,3000,Mercury,CHECKING,true,false,Mercury exports map cleanly to QuickBooks using universal fallback BID 3000.
+relay,Relay,3000,3000,Relay,CHECKING,true,false,Relay statements map cleanly to QuickBooks using universal fallback BID 3000.
+generic,Generic Bank,3000,3000,BANK,CHECKING,true,false,
